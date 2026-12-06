@@ -1,4 +1,5 @@
 Виконані 10 завдань рівня Medium 
+
 https://exercism.org/tracks/csharp/exercises/variable-length-quantity 
 
 https://exercism.org/tracks/csharp/exercises/acronym
